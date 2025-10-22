@@ -1,0 +1,23 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Arquivos temporários e cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configurações do sistema/IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Arquivos de dependência
+*.log
+
+# Dados locais e sensíveis
+.env
+*.pem
+*.key
