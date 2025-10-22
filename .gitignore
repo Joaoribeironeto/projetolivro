@@ -1,23 +1,22 @@
-# Ambientes virtuais
+# venv
 .venv/
 venv/
 env/
+backend/.venv/
 
-# Arquivos temporários e cache
+# cache Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 
-# Configurações do sistema/IDE
+# IDE / SO
 .vscode/
 .idea/
 .DS_Store
 
-# Arquivos de dependência
+# logs e segredos
 *.log
-
-# Dados locais e sensíveis
 .env
 *.pem
 *.key
